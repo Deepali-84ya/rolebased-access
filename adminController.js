@@ -1,0 +1,1 @@
+exports.adminDashboard=(req,res)=>res.send('admin');

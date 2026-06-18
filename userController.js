@@ -1,0 +1,1 @@
+exports.userDashboard=(req,res)=>res.send('user');
